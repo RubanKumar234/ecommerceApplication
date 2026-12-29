@@ -1,0 +1,115 @@
+Request received at: 2026-12-28T13:21:53.987Z
+Method:POST
+URL:/
+Body:undefined
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"082c60d0-6ddf-479d-aab6-ed29c6bdde66","content-length":"0","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:02:21.632Z
+Method:POST
+URL:/
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"28f47c45-43af-4658-956a-576b2685f9ed","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:07:10.899Z
+Method:POST
+URL:/
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"cd9e144b-a477-42a8-8281-42972cfcd46e","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:07:52.420Z
+Method:POST
+URL:/
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"98e7ee58-7970-432a-a34c-43a5e1b0c326","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:37:52.889Z
+Method:POST
+URL:/
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"50ce4761-8004-4dc3-8217-0a0bacd19453","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:40:50.423Z
+Method:POST
+URL:/
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"0d1e6c03-b05c-41db-9b98-8626621605ab","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:42:16.647Z
+Method:POST
+URL:/register
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"66de534c-e71c-4e23-912c-c04f2ae37f95","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:56:43.327Z
+Method:POST
+URL:/signup/register
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"d8d4e06c-83ad-416f-b9b4-57e04535933d","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T14:57:04.003Z
+Method:POST
+URL:/signup/register
+Body:{"name":"Ruban Kumar","email":"rubankumar5234@gmail.com","password":"12345678"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"cache-control":"no-cache","postman-token":"5d359317-6ad3-48b8-b1bf-158b8bad38e3","content-type":"application/json","content-length":"99","host":"localhost:3001","user-agent":"PostmanRuntime/2.21.0","accept":"*/*","accept-encoding":"gzip, deflate, br","connection":"keep-alive"}
+    
+----------------------------------
+Request received at: 2026-12-28T15:24:55.935Z
+Method:POST
+URL:/signup/register
+Body:{"name":"Ruban Kumar B","email":"rubankumar5234@gmail.com","password":"123456789"}
+    
+Params:{}
+Cookies:undefined
+Headers:{"host":"localhost:5173","connection":"close","content-length":"82","sec-ch-ua-platform":"\"Windows\"","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","sec-ch-ua":"\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"","dnt":"1","content-type":"application/json","sec-ch-ua-mobile":"?0","accept":"*/*","origin":"http://localhost:5173","sec-fetch-site":"same-origin","sec-fetch-mode":"cors","sec-fetch-dest":"empty","referer":"http://localhost:5173/","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-IN,en-US;q=0.9,en-GB;q=0.8,en;q=0.7","cookie":"NEXT_LOCALE=en"}
+    
+----------------------------------
+Request received at: 2026-12-28T15:32:06.892Z
+Method:POST
+URL:/signup/register
+    
+----------------------------------
+Request received at: 2026-12-28T15:32:34.900Z
+Method:POST
+URL:/signup/register
+    
+----------------------------------
+Request received at: 2026-12-28T15:32:41.945Z
+Method:POST
+URL:/signup/register
+    
+----------------------------------

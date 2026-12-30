@@ -35,6 +35,8 @@ For webhook recovery, set `RAZORPAY_WEBHOOK_SECRET` in the server environment to
 
 ### Administrator access
 
+For a short-lived course-review account, use the setup in [REVIEW_GUIDE.md](REVIEW_GUIDE.md). It generates credentials once and expires the account after seven days; share the credentials privately.
+
 New accounts are ordinary users. To grant admin access, a trusted database operator must set `isAdmin` to `true` on the intended existing user in the configured MongoDB database. For example, after connecting securely with `mongosh` and selecting the app database:
 
 ```javascript

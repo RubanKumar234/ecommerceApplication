@@ -36,7 +36,7 @@ async function signIn(req, res) {
     try {
         const user = await User.findOne({ email: email.trim() })
         const valid = user && typeof user.password === 'string' && await bcrypt.compare(password, user.password)
-        if (!valid || user.status !== 'Active') {
+        if (!valid || user.status !== 'Active' || (user.demoExpiresAt && user.demoExpiresAt <= new Date())) {
             return res.status(401).json({ message: 'Invalid email or password' })
         }
 
@@ -57,7 +57,7 @@ async function currentUser(req, res) {
 
     try {
         const session = await UserSession.findOne({ tokenHash: hashToken(token), expiresAt: { $gt: new Date() } }).populate('user')
-        if (!session || !session.user || session.user.status !== 'Active') {
+        if (!session || !session.user || session.user.status !== 'Active' || (session.user.demoExpiresAt && session.user.demoExpiresAt <= new Date())) {
             return res.status(401).json({ message: 'Not signed in' })
         }
         return res.json({ user: publicUser(session.user) })

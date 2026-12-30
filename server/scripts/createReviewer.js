@@ -12,7 +12,7 @@ async function createReviewer() {
 
     await mongoose.connect(config.MONGODB_URI, { serverSelectionTimeoutMS: 10000 })
     await User.create({
-        name: 'Course Reviewer',
+        name: 'Admin',
         email,
         password: await bcrypt.hash(password, 12),
         status: 'Active',

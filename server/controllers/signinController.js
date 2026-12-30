@@ -24,7 +24,7 @@ function getToken(req) {
 }
 
 function publicUser(user) {
-    return { id: user._id, name: user.name, email: user.email }
+    return { id: user._id, name: user.name, email: user.email, isAdmin: user.isAdmin === true }
 }
 
 async function signIn(req, res) {

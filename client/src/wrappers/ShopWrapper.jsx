@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { ChevronDown, CircleUserRound, ShoppingBag, Search } from 'lucide-react'
 
-export default function ShopWrapper({ children, navigate, search, onSearch, user, onSignOut }) {
+export default function ShopWrapper({ children, navigate, search, onSearch, user, onSignOut, cartCount }) {
   const [profileOpen, setProfileOpen] = useState(false)
 
   return (
     <div className="store">
-      <div className="store-announcement">A LITTLE MORE JOY IN EVERY ORDER <span>✳</span> WELCOME TO SHOPHUB</div>
+      <div className="store-announcement">DEMO STORE <span>✳</span> TEST PAYMENTS ONLY — NO REAL ORDERS</div>
       <header className="store-header">
         <a className="store-brand" href="/" onClick={(event) => navigate(event, '/')}>shop<span>hub</span><b>.</b></a>
         <label className="store-search">
@@ -25,6 +25,8 @@ export default function ShopWrapper({ children, navigate, search, onSearch, user
                   <>
                     <strong>Hello, {user.name}!</strong>
                     <p>{user.email}</p>
+                    <a href="/orders" onClick={(event) => { setProfileOpen(false); navigate(event, '/orders') }}>My orders</a>
+                    {user.isAdmin && <a href="/admin" onClick={(event) => { setProfileOpen(false); navigate(event, '/admin') }}>Manage products</a>}
                     <button className="profile-signout" type="button" onClick={onSignOut}>Sign out</button>
                   </>
                 ) : (
@@ -38,7 +40,7 @@ export default function ShopWrapper({ children, navigate, search, onSearch, user
               </div>
             )}
           </div>
-          <a className="header-bag" href="#products"><ShoppingBag size={22} /><span>Shop</span></a>
+          <a className="header-bag" href="/cart" onClick={(event) => navigate(event, '/cart')} aria-label={`Cart, ${cartCount} items`}><ShoppingBag size={22} /><span>Cart ({cartCount})</span></a>
         </div>
       </header>
       {children}

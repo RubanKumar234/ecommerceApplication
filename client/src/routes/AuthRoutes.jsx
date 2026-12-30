@@ -18,5 +18,5 @@ export default function AuthRoutes() {
   }
   if (path === '/signin') return <SignInPage navigate={navigate} />
   if (path === '/signup') return <SignUpPage navigate={navigate} />
-  return <HomePage navigate={navigate} />
+  return <HomePage navigate={navigate} path={path} />
 }

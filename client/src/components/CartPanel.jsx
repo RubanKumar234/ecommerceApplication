@@ -24,7 +24,7 @@ export default function CartPanel({ items, onChangeQuantity, onCheckout }) {
               </div>
             </div>
           ))}
-          <button className="cart-checkout" type="button" onClick={onCheckout}>Continue to checkout</button>
+          <button className="cart-checkout" type="button" onClick={onCheckout}>View cart</button>
         </div>
       )}
       <button className="cart-summary" type="button" onClick={() => setExpanded(!expanded)} aria-expanded={expanded} aria-controls="cart-contents">

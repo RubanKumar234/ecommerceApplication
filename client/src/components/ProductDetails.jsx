@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { ArrowLeft, ShoppingBag } from 'lucide-react'
+import ProductReviews from './ProductReviews'
+import { ToastContainer } from 'react-toastify'
 
 const labels = {
   brand: 'Brand', color: 'Color', category: 'Category', type: 'Product type',
@@ -7,7 +9,7 @@ const labels = {
   size: 'Available sizes', ram: 'RAM', storage: 'Storage',
 }
 
-export default function ProductDetails({ product, onClose, onAdd, onOrder }) {
+export default function ProductDetails({ product, user, onClose, onAdd, onOrder }) {
   const dialogRef = useRef(null)
 
   useEffect(() => {
@@ -18,6 +20,7 @@ export default function ProductDetails({ product, onClose, onAdd, onOrder }) {
 
   return (
     <dialog ref={dialogRef} className="product-dialog" onCancel={onClose} aria-labelledby="detail-title">
+      <ToastContainer containerId="reviews" position="top-right" autoClose={5000} pauseOnHover={false} pauseOnFocusLoss={false} />
       <div className="detail-header">
         <button type="button" onClick={onClose}><ArrowLeft size={19} /> Back to shopping</button>
         <span>shophub<span className="detail-dot">.</span></span>
@@ -49,6 +52,7 @@ export default function ProductDetails({ product, onClose, onAdd, onOrder }) {
             </dl>
           </div>
           <p className="detail-disclaimer">Specifications are illustrative and will be replaced when the product catalog is connected.</p>
+          <ProductReviews productId={product.id} user={user} />
         </div>
       </div>
     </dialog>

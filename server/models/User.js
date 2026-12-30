@@ -1,6 +1,11 @@
 const mongoose = require('mongoose')
 
 const userSchema = new mongoose.Schema({
+    isAdmin: { type: Boolean, default: false },
+    deliveryAddress: {
+        name: String, phone: String, line1: String, line2: String,
+        city: String, state: String, postalCode: String,
+    },
     name:String,
     email:String,
     username:{

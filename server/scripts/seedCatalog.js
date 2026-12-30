@@ -1,3 +1,4 @@
+require('dotenv').config({ path: require('path').join(__dirname, '..', '.env'), quiet: true })
 const mongoose = require('mongoose')
 const { MONGODB_URI } = require('../utils/config')
 const Product = require('../models/Product')

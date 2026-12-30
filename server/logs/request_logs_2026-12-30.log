@@ -483,3 +483,868 @@ Method:GET
 URL:/categories
     
 ----------------------------------
+Request received at: 2026-12-30T08:32:14.198Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:32:14.230Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:32:14.232Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:32:14.237Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T08:37:54.502Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:37:54.506Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:37:54.507Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T08:53:31.012Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:53:31.027Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:53:31.028Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T08:54:00.354Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:54:00.358Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:54:00.361Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:54:00.362Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T08:54:00.362Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:56:49.716Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T08:56:49.718Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T08:56:49.719Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.083Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.092Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.095Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.101Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.101Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:00:32.100Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:01:45.271Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:01:45.275Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:02:04.253Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:07:49.726Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:07:49.734Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:07:49.744Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:07:49.745Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:07:49.743Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:00.695Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:00.695Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:11.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:11.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:22.695Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:22.695Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:33.703Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:33.704Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:44.691Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:44.691Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:55.697Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:55.697Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.530Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.560Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.570Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.627Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.630Z
+Method:POST
+URL:/signin/logout
+    
+----------------------------------
+Request received at: 2026-12-30T09:08:58.633Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:06.690Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:06.690Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:13.076Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:17.697Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:17.697Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:28.693Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:28.694Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:39.690Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:39.690Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:50.685Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:09:50.686Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:01.693Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:01.694Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:12.685Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:12.684Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:23.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:23.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:34.703Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:34.702Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:45.691Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:45.691Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:56.695Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:10:56.695Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:07.695Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:07.696Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:18.696Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:18.696Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:29.689Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:29.689Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:40.689Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:40.689Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:51.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:11:51.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:02.701Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:02.700Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:13.696Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:13.696Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:24.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:24.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:35.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:35.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:46.697Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:46.698Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:57.695Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:12:57.694Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:08.691Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:08.691Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:19.700Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:19.700Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:30.692Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:30.692Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:41.688Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:41.689Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:52.695Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:13:52.696Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:03.690Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:03.691Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:14.688Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:14.689Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:25.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:25.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:35.708Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:35.708Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:37.976Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:37.977Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:41.390Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:41.390Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:51.787Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:14:51.792Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:02.699Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:02.706Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:13.686Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:13.687Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:24.678Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:24.679Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:35.684Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:15:35.688Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.577Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.580Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.582Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.586Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.588Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:16:42.589Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:39.195Z
+Method:GET
+URL:/orders
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:45.072Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:45.076Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:49.062Z
+Method:GET
+URL:/orders
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:50.403Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T09:20:59.078Z
+Method:PUT
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T09:21:02.285Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T09:21:02.288Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T09:21:02.290Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T09:21:02.395Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T09:26:43.561Z
+Method:POST
+URL:/payments/orders
+    
+----------------------------------
+Request received at: 2026-12-30T09:55:28.446Z
+Method:POST
+URL:/payments/orders
+    
+----------------------------------
+Request received at: 2026-12-30T09:57:33.864Z
+Method:POST
+URL:/payments/verify
+    
+----------------------------------
+Request received at: 2026-12-30T09:57:46.343Z
+Method:GET
+URL:/orders
+    
+----------------------------------
+Request received at: 2026-12-30T10:00:52.686Z
+Method:GET
+URL:/orders
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.903Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.926Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.931Z
+Method:POST
+URL:/signin
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.939Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.943Z
+Method:POST
+URL:/signin/logout
+    
+----------------------------------
+Request received at: 2026-12-30T10:01:19.946Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:19.711Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.607Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.612Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.616Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.619Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.624Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T10:07:44.626Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:19:30.715Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T10:19:30.728Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T10:19:30.734Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:23:26.934Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T10:23:26.923Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T10:23:26.936Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T10:26:19.822Z
+Method:GET
+URL:/delivery-address
+    
+----------------------------------
+Request received at: 2026-12-30T10:26:34.015Z
+Method:GET
+URL:/orders
+    
+----------------------------------
+Request received at: 2026-12-30T11:26:54.632Z
+Method:GET
+URL:/products
+    
+----------------------------------
+Request received at: 2026-12-30T11:26:54.643Z
+Method:GET
+URL:/categories
+    
+----------------------------------
+Request received at: 2026-12-30T11:26:54.655Z
+Method:GET
+URL:/signin/session
+    
+----------------------------------
+Request received at: 2026-12-30T11:26:55.450Z
+Method:GET
+URL:/orders
+    
+----------------------------------

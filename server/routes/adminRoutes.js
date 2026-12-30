@@ -2,9 +2,37 @@ const express = require('express')
 const mongoose = require('mongoose')
 const Product = require('../models/Product')
 const Category = require('../models/Category')
+const Order = require('../models/Order')
 const { optionalUser, requireUser, requireAdmin } = require('../middlewares/session')
 const router = express.Router()
 router.use(optionalUser, requireUser, requireAdmin)
+
+router.get('/orders', async (req, res) => {
+    try {
+        const orders = await Order.find({ status: 'paid' }).sort({ createdAt: -1 }).select('items amount currency status createdAt deliveryStatus deliveryHistory.status deliveryHistory.updatedAt').lean()
+        res.json(orders)
+    } catch (error) {
+        console.error('Admin order lookup failed:', error.message)
+        res.status(500).json({ message: 'Unable to load orders' })
+    }
+})
+
+router.put('/orders/:id/delivery', async (req, res) => {
+    const previousStatus = { processing: 'pending', shipped: 'processing', delivered: 'shipped' }
+    const status = req.body && req.body.status
+    if (!mongoose.isValidObjectId(req.params.id) || !Object.hasOwn(previousStatus, status)) return res.status(400).json({ message: 'Invalid delivery status' })
+    try {
+        const expected = previousStatus[status]
+        const query = { _id: req.params.id, status: 'paid', deliveryStatus: expected === 'pending' ? { $in: ['pending', null] } : expected }
+        const event = { status, updatedAt: new Date(), updatedBy: req.user._id }
+        const order = await Order.findOneAndUpdate(query, { $set: { deliveryStatus: status }, $push: { deliveryHistory: event } }, { new: true, runValidators: true }).select('items amount currency status createdAt deliveryStatus deliveryHistory.status deliveryHistory.updatedAt').lean()
+        if (!order) return res.status(409).json({ message: 'Order must be paid and at the previous delivery stage. Refresh and try again.' })
+        res.json(order)
+    } catch (error) {
+        console.error('Updating delivery status failed:', error.message)
+        res.status(500).json({ message: 'Unable to update delivery status' })
+    }
+})
 
 function productFields(body) {
     const { name, category, price, image, brand, color, tag } = body || {}

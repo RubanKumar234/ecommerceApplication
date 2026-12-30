@@ -25,6 +25,10 @@ Start the client in another terminal with `cd client` and `npm install`, then `n
 
 The server creates an order using catalog prices, verifies the checkout signature and fetches the payment status from Razorpay. A captured payment is recorded as paid; an authorized payment remains pending capture. Orders are saved in the `orders` MongoDB collection. Signed-in users can see orders placed while signed in; guest orders are not linked to an account. The cart is stored in this browser, so it survives refresh and sign-in but is not shared across devices.
 
+### Demo order tracking
+
+Signed-in customers can open **Account → My orders** and refresh their tracking status. Payment and delivery are separate: delivery tracking starts once payment is captured. An administrator can open **Account → Manage products → Order tracking** and advance paid orders through processing, shipped, and delivered. Each change is stored with a timestamp. These statuses are manually maintained demo data; no courier is connected and no real delivery is arranged. Existing paid orders without a delivery status appear as pending until updated.
+
 ### Payment recovery
 
 For webhook recovery, set `RAZORPAY_WEBHOOK_SECRET` in the server environment to a separate secret you choose. In the Razorpay **Test Mode** dashboard, configure a webhook pointing to `https://YOUR_PUBLIC_BACKEND/payments/webhook` (or `/api/payments/webhook` if your public proxy strips `/api`) and subscribe to `payment.authorized`, `payment.captured`, and `order.paid`. The dashboard secret must match the server value. Restart the server after changing it. Razorpay must be able to reach the public HTTPS endpoint; localhost alone is not reachable. Webhook signatures are verified using the original request body and paid orders are not downgraded by late authorization events. Without this configuration, recovery is unavailable: check the test dashboard before retrying an uncertain payment.

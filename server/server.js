@@ -1,20 +1,23 @@
 require('dotenv').config({ path: require('path').join(__dirname, '.env'), quiet: true })
-const mongoose = require('mongoose');
+const mongoose = require('mongoose')
+const config = require('./utils/config')
+
+// Fail requests promptly while MongoDB is unavailable instead of buffering them.
+mongoose.set('bufferCommands', false)
 const app = require('./app')
-const { MONGODB_URI, PORT, HOST } = require("./utils/config");
 
+async function connectDatabase() {
+    try {
+        await mongoose.connect(config.MONGODB_URI, { serverSelectionTimeoutMS: 10000 })
+        console.log('Connected to database')
+    } catch (error) {
+        console.error('Unable to connect to the database; retrying in 5 seconds.')
+        setTimeout(connectDatabase, 5000)
+    }
+}
 
-mongoose
-        .connect(MONGODB_URI)
-        .then(() => {
-            console.log('connected to database')
-
-            app.listen(PORT, HOST, ()=>{
-                console.log('Server running at http://'+HOST+':'+PORT)
-            })
-        })
-        .catch(() => {
-            console.log('Interupt to connect')
-        })
+mongoose.connection.on('disconnected', () => console.warn('Database disconnected; waiting for reconnection.'))
+app.listen(config.PORT, config.HOST, () => console.log(`Server running at http://${config.HOST}:${config.PORT}`))
+connectDatabase()
 
 

@@ -6,6 +6,11 @@ const logger = require('./middlewares/loggers')
 
 
 const app = express()
+
+app.use((req, res, next) => {
+  res.set('Cache-Control', 'no-store')
+  next()
+})
 app.use('/payments/webhook', express.raw({ type: 'application/json' }), require('./routes/paymentWebhook'))
 
 /* app.use('/',(req, res) => {

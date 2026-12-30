@@ -1,5 +1,9 @@
-MONGODB_URI = 'mongodb+srv://rubankumar5234_db_user:nfbZnU9B15QplBX9@cluster0.7pcdal5.mongodb.net/ecommerceapp'
-PORT = 3001
-HOST = 'localhost'
+const MONGODB_URI = process.env.MONGODB_URI
+const PORT = Number(process.env.PORT || 3001)
+const HOST = process.env.HOST || '127.0.0.1'
+
+if (!MONGODB_URI) {
+  throw new Error('MONGODB_URI is required')
+}
 
 module.exports = { MONGODB_URI, PORT, HOST }

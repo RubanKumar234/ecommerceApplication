@@ -1,3 +1,23 @@
 # Local environment files may contain secrets
 .env
 .env.*
+
+# Dependencies and generated builds
+node_modules/
+dist/
+coverage/
+.netlify/
+
+# Logs and local debugging output
+*.log
+server/logs/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system files
+.DS_Store
+Thumbs.db
